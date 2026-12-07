@@ -2,7 +2,7 @@
 
 #include <iostream>
 #include <iomanip>
-#include using namespace std;
+using namespace std;
 
 int main() {
 
