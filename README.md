@@ -1,6 +1,7 @@
 // Calorie-Calculator Code
 
 #include <iostream>
+#include <iomanip>
 #include using namespace std;
 
 int main() {
@@ -24,6 +25,16 @@ int total_calories;
 
 double jog_hours;
 double run_hours;
+
+// User Input
+cout << "How many Big Macs? ";
+  cin >> big_mac_count;
+
+cout << "How many Medium Fries? ";
+  cin >> fries_count;
+
+cout << "How many Small Shakes? ";
+  cin >> shake_count;
 
 // Calculations
 big_mac_total = big_mac_count * BIG_MAC_CALORIES;
