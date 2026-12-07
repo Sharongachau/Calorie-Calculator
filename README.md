@@ -57,5 +57,5 @@ cout << "Total Calories: " << total_calories << endl;
 cout << "Hours to Jog: " << jog_hours << " hours" << endl;
 cout << "Hours to Run: " << run_hours << " hours" << endl;
 
-return 0;return 0;
+return 0;
 }
